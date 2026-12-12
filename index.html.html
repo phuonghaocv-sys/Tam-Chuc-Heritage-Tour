@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đặt tour · Tam Chúc Heritage Tour</title>
+<meta name="claude:search" content="Website đặt tour Tam Chúc Heritage Tour: chọn ngày trên lịch cuối tuần, số khách, ba gói giá, điền thông tin, xem lại và nhận mã đặt chỗ. Có trang tra cứu và hủy đặt chỗ, đổi ngôn ngữ Việt – Anh. Giống một trang đặt tour trực tuyến như Klook hoặc GetYourGuide.">
+<style>
+:root{--bg:#F5F0E3;--card:#FFFDF8;--ink:#1A423F;--txt:#3F4D4A;--mut:#66665A;--brn:#8A4E0A;--line:#E3D9BE;--pri:#1A423F;--priTx:#F5F0E3;--acc:#E8A33D;--accTx:#1A2A28;--selBg:#FBE4BC;--selTx:#3A2A0A;--tile:#DCEAE3;--tileTx:#1A423F;--err:#B3261E;--ok:#2E7D5B;--hd:#1A423F;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#102B29;--card:#18403C;--ink:#F5F0E3;--txt:#CAD6D1;--mut:#A9BDB7;--brn:#F0B95C;--line:#2E5C58;--pri:#2F6F68;--selBg:#4A3F22;--selTx:#FFF1D0;--tile:#2C5F59;--tileTx:#F5F0E3;--err:#FF9E94;--ok:#7FD1A5;--hd:#0B1F1E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#102B29;--card:#18403C;--ink:#F5F0E3;--txt:#CAD6D1;--mut:#A9BDB7;--brn:#F0B95C;--line:#2E5C58;--pri:#2F6F68;--selBg:#4A3F22;--selTx:#FFF1D0;--tile:#2C5F59;--tileTx:#F5F0E3;--err:#FF9E94;--ok:#7FD1A5;--hd:#0B1F1E;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:20}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.2;margin:0 0 8px}
+button{font:inherit;cursor:pointer}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:21;background:var(--hd);color:#F5F0E3}
+.in{max-width:1100px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font:700 18px Georgia,serif;background:none;border:0;color:#F5F0E3;margin-right:auto;padding:0}
+.hd nav button{background:none;border:0;color:#F5F0E3;padding:6px 10px;border-radius:8px}
+.hd nav button[aria-current="page"]{background:rgba(255,255,255,.16);font-weight:700}
+.lg{display:flex;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.lg button{border:0;background:none;color:#F5F0E3;padding:5px 11px;font-weight:700;font-size:13px}
+.lg button[aria-pressed="true"]{background:var(--acc);color:var(--accTx)}
+.art svg{display:block;width:100%;height:clamp(120px,22vw,230px)}
+.wrap{max-width:1100px;margin:auto;padding:20px 16px 40px}
+.cols{display:grid;gap:24px;grid-template-columns:1fr;grid-template-areas:"head" "book" "tabs"}
+@media(min-width:900px){.cols{grid-template-columns:1fr 380px;grid-template-areas:"head book" "tabs book";grid-template-rows:auto 1fr;align-items:start}.book{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}}
+.head{grid-area:head}.book{grid-area:book}.tabsec{grid-area:tabs}
+.eb{color:var(--brn);font-weight:700;font-size:12px;letter-spacing:.05em;margin:0 0 6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.facts div{background:var(--tile);color:var(--tileTx);border-radius:12px;padding:10px 12px}.facts b{display:block}.facts small{opacity:.9}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin-bottom:16px;overflow-x:auto}
+.tabs button{background:none;border:0;padding:10px 14px;color:var(--txt);border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-color:var(--acc)}
+.tl{border-left:3px solid var(--acc);margin:0 0 0 8px;padding-left:16px}.tl div{position:relative;margin-bottom:14px}
+.tl div::before{content:"";position:absolute;left:-23px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--acc)}
+.tl time{font-weight:700;color:var(--ink)}.tl small{display:block;color:var(--brn)}
+ul.ck{list-style:none;padding:0;margin:0}ul.ck li{padding:4px 0 4px 24px;position:relative}ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.g2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.note{font-size:13px;color:var(--brn)}
+.book h3{font-size:20px}
+.lab{font-weight:700;color:var(--ink);font-size:14px;margin:14px 0 6px;display:block}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal .wd{font-size:12px;color:var(--mut);font-style:normal;font-weight:700}
+.dy{min-height:40px;border-radius:8px;border:0;background:none;color:var(--mut);opacity:.4;font-style:normal;padding:3px 0;display:block}
+button.dy{opacity:1;background:var(--tile);color:var(--tileTx);font-weight:700}
+button.dy[aria-pressed="true"]{background:var(--acc);color:var(--accTx)}
+.dy small{display:block;font-size:10px;font-weight:400;line-height:1}
+.dy.full{text-decoration:line-through}
+.mh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.mh b{color:var(--ink)}
+.mh button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink)}.mh button:disabled{opacity:.35}
+.step{display:flex;align-items:center;gap:14px}.step button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px}.step button:disabled{opacity:.35}.step b{font:700 20px Georgia,serif;color:var(--ink);min-width:26px;text-align:center}
+.opt{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:10px;width:100%;cursor:pointer;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.opt[aria-pressed="true"]{border-color:var(--acc);background:var(--selBg);color:var(--selTx)}
+.opt:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.opt b{color:var(--ink)}.opt[aria-pressed="true"] b{color:var(--selTx)}.opt small{display:block;color:var(--mut)}.opt[aria-pressed="true"] small{color:var(--selTx)}
+.tag{background:var(--acc);color:var(--accTx);font-size:11px;font-weight:700;border-radius:99px;padding:1px 8px;margin-left:6px}
+.tot{background:var(--selBg);color:var(--selTx);border-radius:12px;padding:12px 14px;margin:12px 0}.tot b{font:700 22px Georgia,serif}
+.btn{width:100%;border:0;border-radius:12px;padding:13px;font-weight:700;font-size:16px;background:var(--acc);color:var(--accTx)}
+.btn.s{background:transparent;color:var(--ink);border:2px solid var(--line);width:auto;padding:11px 18px}
+.btn.p{background:var(--pri);color:var(--priTx)}
+.btn:disabled{opacity:.5}
+.err{color:var(--err);font-weight:600;font-size:14px;margin:6px 0 0}
+.sts{display:flex;list-style:none;padding:0;margin:0 0 20px;gap:8px}.sts li{flex:1;text-align:center;font-size:13px;padding:8px 4px;border-radius:10px;background:var(--card);border:1px solid var(--line);color:var(--mut)}
+.sts li.on{background:var(--acc);color:var(--accTx);font-weight:700;border-color:var(--acc)}.sts li.dn{color:var(--ink)}
+label.f{display:block;font-weight:600;color:var(--ink);font-size:14px;margin-bottom:14px}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;box-sizing:border-box;font:inherit;padding:11px 12px;margin-top:5px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+input.bad{border-color:var(--err)}textarea{min-height:76px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}.seg button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 14px}
+.seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--accTx);font-weight:700}
+.ag{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:6px 0}.ag input{margin-top:4px;width:18px;height:18px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}.row span:first-child{color:var(--mut)}.row b{color:var(--ink);text-align:right}
+.code{font:700 30px ui-monospace,Consolas,monospace;letter-spacing:.08em;background:var(--selBg);color:var(--selTx);border-radius:12px;padding:10px 16px;display:inline-block;margin:6px 0 10px}
+.bk{margin-bottom:12px}.bk .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.st{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--tile);color:var(--tileTx)}.st.c{background:var(--line);color:var(--mut)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{background:var(--hd);color:#E7EEEA;font-size:14px}footer div{max-width:1100px;margin:auto;padding:22px 16px}
+.srch{display:flex;gap:8px;margin-bottom:16px}.srch input{margin:0}.srch .btn{width:auto;padding:0 20px}
+</style></head><body>
+<header class="hd"><div class="in"><button class="logo" data-a="view:tour">🏯 Tam Chúc Heritage Tour</button><nav id="nav"></nav><div class="lg" id="lg"></div></div></header>
+<main id="app"></main>
+<footer><div id="ft"></div></footer>
+<script>
+const CAP=12,MIN='2027-04-01',PK=[{p:120000,h:40000},{p:140000,h:55000},{p:170000,h:70000}],KEY='tchtBookings';
+const D={vi:{
+n1:'Tour',n2:'Đặt chỗ của tôi',eb:'TOUR TRẢI NGHIỆM · TAM CHÚC',sub:'Học sinh địa phương kể chuyện chùa Tam Chúc bằng hai ngôn ngữ, rồi cùng thưởng thức bữa ăn do hộ dân chuẩn bị.',
+facts:[['⏱️','3 giờ','Lịch mẫu bắt đầu 08:00'],['👥','8–12 khách','Tối đa 12 khách/tour'],['🗣️','Việt – Anh','Thuyết minh + audio QR'],['🍚','Ẩm thực hộ dân','Bữa ăn tại nhà dân']],
+tabs:['Tổng quan','Lịch trình','Gói & giá','Lưu ý'],
+ov:[['Học sinh địa phương dẫn tour','Gần gũi, chân thực, không thương mại hóa quá mức.'],['Nhóm nhỏ 8–12 khách','Dễ trò chuyện và giữ yên tĩnh nơi tâm linh.'],['Song ngữ Việt – Anh','Thuyết minh và audio QR tại mỗi điểm dừng.'],['Ẩm thực của hộ dân','Tiền ẩm thực chuyển trực tiếp cho hộ dân, chia sẻ lợi ích minh bạch.']],
+it:[['08:00','Đón khách','Phát thẻ tên, nhắc quy tắc ứng xử nơi tâm linh'],['08:15','Tham quan 3–4 điểm dừng','Lịch sử, kiến trúc, ý nghĩa tâm linh (15–20 phút mỗi điểm), nghe audio QR song ngữ'],['09:30','Nghỉ chân','Nước uống, khăn lạnh, hỏi đáp'],['09:45','Chuyện làng quê','Đời sống và lễ hội làng Tam Chúc'],['10:15','Bữa ăn tại hộ dân','Gặp chủ nhà, xem chuẩn bị món, thưởng thức'],['11:15','Kết thúc','Điền phản hồi, nhận bookmark, chụp ảnh']],
+pk:[{n:'Cơ bản',b:'Phù hợp: đoàn học sinh',i:['Thuyết minh + nước uống','Suất ăn nhẹ']},{n:'Tiêu chuẩn',tag:'Nhiều khách chọn',b:'Phù hợp: đa số khách',i:['Thuyết minh song ngữ Việt – Anh','Audio QR tại mỗi điểm dừng','Suất ăn đầy đủ + bookmark']},{n:'Trải nghiệm',b:'Phù hợp: khách quốc tế, gia đình',i:['Như gói Tiêu chuẩn','Cùng nấu một món với gia đình chủ nhà']}],
+per:'/khách',hostL:'Trả hộ dân',
+notes:['Tour tổ chức ngoài giờ học, luôn có giáo viên đi cùng và phụ huynh hỗ trợ giám sát.','Xin giữ yên tĩnh ở nơi tâm linh; nên dùng tai nghe khi nghe audio.','Khuyến khích mang bình nước cá nhân, hạn chế rác thải.','Nếu có dị ứng hoặc kiêng ăn, hãy ghi chú khi đặt để nhóm báo hộ dân.','Thời tiết xấu hoặc quá đông khách: nhóm có thể điều chỉnh hoặc hoãn tour và báo trước qua Zalo/email.','Giá chưa gồm vé và phương tiện nội khu; khách thanh toán riêng theo biểu giá hiện hành.','Tên các điểm dừng sẽ chốt sau khảo sát thực địa và khi Ban quản lý đồng ý.'],
+wH:'Đặt tour',wDate:'Chọn ngày (tour chạy cuối tuần)',legend:'Số nhỏ là số chỗ còn lại',wG:'Số khách',wP:'Chọn gói',total:'Tạm tính',host:'chuyển trực tiếp cho hộ dân',cont:'Tiếp tục',needDate:'Vui lòng chọn ngày đi.',excl:'Giá chưa gồm vé và phương tiện nội khu.',
+mo:['Tháng 1','Tháng 2','Tháng 3','Tháng 4','Tháng 5','Tháng 6','Tháng 7','Tháng 8','Tháng 9','Tháng 10','Tháng 11','Tháng 12'],wd:['T2','T3','T4','T5','T6','T7','CN'],days:['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'],
+steps:['Chọn tour','Thông tin khách','Xem lại & gửi'],cName:'Họ tên',cPhone:'Số điện thoại / Zalo',cEmail:'Email (không bắt buộc)',cLang:'Ngôn ngữ thuyết minh',langs:['Tiếng Việt','English','Song ngữ'],cDiet:'Dị ứng / kiêng ăn',cNote:'Ghi chú thêm',
+next:'Xem lại đặt chỗ',back:'‹ Quay lại',edit:'Sửa thông tin',agree:'Tôi đã đọc phần lưu ý, đồng ý giữ yên tĩnh nơi tâm linh và hiểu giá chưa gồm vé, phương tiện nội khu.',submit:'Gửi yêu cầu đặt tour',
+eName:'Vui lòng nhập họ tên.',ePhone:'Số điện thoại không hợp lệ.',eEmail:'Email không hợp lệ.',eAgree:'Vui lòng đồng ý để tiếp tục.',pay:'Hình thức thanh toán sẽ được nhóm xác nhận qua Zalo/email.',
+sumH:'Tóm tắt đặt chỗ',lDate:'Ngày đi',lGuests:'Số khách',lPkg:'Gói',lName:'Người đặt',lContact:'Liên hệ',lLang:'Thuyết minh',lDiet:'Ăn uống',none:'Không có',
+dOk:'Đã gửi yêu cầu đặt tour',dCode:'Mã đặt chỗ của bạn',dCopy:'Sao chép mã',dCopied:'Đã sao chép ✓',dNextH:'Bước tiếp theo',dSteps:['Nhóm kiểm tra lịch và liên hệ bạn qua Zalo/email để xác nhận ngày đi, số khách và gói dịch vụ.','Điểm hẹn đón khách sẽ được báo khi xác nhận.','Trước ngày đi: đọc lưu ý và mang bình nước cá nhân.'],dNote:'Chức năng gửi đặt chỗ tới nhóm sẽ được kết nối trước khi tour chạy thử.',dMine:'Xem đặt chỗ của tôi',dHome:'Về trang tour',
+mH:'Đặt chỗ của tôi',mQ:'Nhập mã đặt chỗ (ví dụ TC-AB12C)',mGo:'Tra cứu',mNone:'Chưa có đặt chỗ nào.',mNote:'Danh sách chỉ lưu trên trình duyệt này.',st:{pending:'Chờ nhóm xác nhận',cancel:'Đã hủy'},cancel:'Hủy yêu cầu',sure:'Hủy yêu cầu này?',yes:'Xác nhận hủy',no:'Giữ lại',
+ft:'Nhóm học sinh lớp 8A2 · Trường THCS Tam Chúc · Zalo: [số của nhóm] · Người hướng dẫn: cô Vũ Thị Hoàn, cô Hoàng Mai Hương'},
+en:{n1:'Tour',n2:'My bookings',eb:'EXPERIENCE TOUR · TAM CHÚC',sub:'Local students tell the story of Tam Chúc Pagoda in two languages, followed by a meal prepared by local households.',
+facts:[['⏱️','3 hours','Sample start 08:00'],['👥','8–12 guests','Max 12 per tour'],['🗣️','Vietnamese – English','Guiding + QR audio'],['🍚','Local meals','Eaten at a village home']],
+tabs:['Overview','Itinerary','Packages & prices','Good to know'],
+ov:[['Led by local students','Friendly and genuine, not over-commercialised.'],['Small groups of 8–12','Easy to chat, and quiet at sacred sites.'],['Vietnamese – English','Guiding and QR audio at every stop.'],['Meals by local households','Food money goes directly to the households, with transparent benefit sharing.']],
+it:[['08:00','Welcome guests','Name tags and etiquette for sacred sites'],['08:15','Visit 3–4 stops','History, architecture, spiritual meaning (15–20 min per stop), bilingual QR audio'],['09:30','Rest break','Drinks, cold towels, Q&A'],['09:45','Village stories','Life and festivals of Tam Chúc village'],['10:15','Meal at a local home','Meet the host, watch the prep, enjoy the meal'],['11:15','Wrap-up','Feedback, bookmark, photos']],
+pk:[{n:'Basic',b:'Best for: school groups',i:['Guiding + drinks','Light meal set']},{n:'Standard',tag:'Most guests',b:'Best for: most guests',i:['Bilingual Vietnamese–English guiding','QR audio at every stop','Full meal set + bookmark']},{n:'Experience',b:'Best for: international guests, families',i:['Same as Standard','Cook a dish together with a host family']}],
+per:'/guest',hostL:'Paid to households',
+notes:['Tours run outside school hours, always with a teacher, and parents help supervise.','Please keep quiet at sacred sites; headphones recommended for the audio.','Bring your own water bottle to reduce waste.','Tell us about allergies or dietary needs when booking so we can inform the household.','In bad weather or heavy crowds the team may adjust or postpone the tour and will notify you by Zalo/email.','Prices exclude the in-site electric cart ticket and transport; guests pay separately at the current rate.','Stop names will be finalised after the field survey and approval by the site management.'],
+wH:'Book this tour',wDate:'Pick a date (weekend tours)',legend:'Small number = seats left',wG:'Guests',wP:'Choose a package',total:'Estimated total',host:'goes directly to households',cont:'Continue',needDate:'Please pick a date.',excl:'Prices exclude the in-site cart ticket and transport.',
+mo:['January','February','March','April','May','June','July','August','September','October','November','December'],wd:['Mo','Tu','We','Th','Fr','Sa','Su'],days:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
+steps:['Choose tour','Guest details','Review & send'],cName:'Full name',cPhone:'Phone / Zalo',cEmail:'Email (optional)',cLang:'Guiding language',langs:['Vietnamese','English','Bilingual'],cDiet:'Allergies / dietary needs',cNote:'Additional notes',
+next:'Review booking',back:'‹ Back',edit:'Edit details',agree:'I have read the notes, will stay quiet at sacred sites, and understand prices exclude the cart ticket and transport.',submit:'Send booking request',
+eName:'Please enter your name.',ePhone:'Invalid phone number.',eEmail:'Invalid email.',eAgree:'Please agree to continue.',pay:'The team will confirm the payment method via Zalo/email.',
+sumH:'Booking summary',lDate:'Date',lGuests:'Guests',lPkg:'Package',lName:'Name',lContact:'Contact',lLang:'Guiding',lDiet:'Dietary',none:'None',
+dOk:'Booking request sent',dCode:'Your booking code',dCopy:'Copy code',dCopied:'Copied ✓',dNextH:'What happens next',dSteps:['The team checks the schedule and contacts you by Zalo/email to confirm the date, guests and package.','The meeting point will be shared on confirmation.','Before the day: read the notes and bring a water bottle.'],dNote:'Sending requests to the team will be connected before the pilot tours.',dMine:'View my bookings',dHome:'Back to the tour',
+mH:'My bookings',mQ:'Enter booking code (e.g. TC-AB12C)',mGo:'Search',mNone:'No bookings yet.',mNote:'This list is stored in this browser only.',st:{pending:'Awaiting confirmation',cancel:'Cancelled'},cancel:'Cancel request',sure:'Cancel this request?',yes:'Yes, cancel',no:'Keep it',
+ft:'Class 8A2 students · Tam Chúc Secondary School · Zalo: [team number] · Mentors: Ms. Vũ Thị Hoàn, Ms. Hoàng Mai Hương'}};
+let B=[];try{B=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(B))}catch(e){}};
+const S={lang:'vi',view:'tour',tab:0,step:2,cm:{y:2027,mo:3},date:'',guests:10,pkg:1,wErr:false,f:{name:'',phone:'',email:'',lang:0,diet:'',note:'',agree:false},e:{},last:null,copied:false,q:'',qa:'',cx:''};
+const T=()=>D[S.lang],$=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0'),m=n=>n.toLocaleString('vi-VN')+' đ';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const left=k=>CAP-B.filter(b=>b.date===k&&b.status!=='cancel').reduce((a,b)=>a+b.guests,0);
+const fmt=k=>{const[y,mo,d]=k.split('-').map(Number);return `${T().days[new Date(Date.UTC(y,mo-1,d)).getUTCDay()]}, ${pad(d)}/${pad(mo)}/${y}`};
+const art=`<svg viewBox="0 0 1200 230" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tam Chúc"><rect width="1200" height="230" fill="#F7E3B5"/><circle cx="900" cy="80" r="38" fill="#E8A33D"/><path d="M0 150 L150 70 L260 125 L400 50 L560 140 L700 85 L860 150 L1000 100 L1200 150 V230 H0Z" fill="#8FB1A6"/><path d="M0 175 L200 115 L360 165 L540 105 L720 170 L920 120 L1200 170 V230 H0Z" fill="#5F8F84"/><g fill="#1A423F"><rect x="592" y="96" width="16" height="7"/><rect x="595" y="82" width="10" height="14"/><path d="M584 118 L600 92 L616 118Z"/><path d="M578 140 L600 108 L622 140Z"/><rect x="584" y="140" width="32" height="26"/></g><rect y="178" width="1200" height="52" fill="#1A423F"/></svg>`;
+function cal(){const t=T(),{y,mo}=S.cm,first=(new Date(Date.UTC(y,mo,1)).getUTCDay()+6)%7,n=new Date(Date.UTC(y,mo+1,0)).getUTCDate();
+let c=t.wd.map(x=>`<i class="wd">${x}</i>`).join('')+'<i></i>'.repeat(first);
+for(let d=1;d<=n;d++){const k=`${y}-${pad(mo+1)}-${pad(d)}`,ok=(first+d-1)%7>=5&&k>=MIN,l=left(k);
+c+=!ok?`<i class="dy">${d}</i>`:l<=0?`<i class="dy full">${d}</i>`:`<button class="dy" data-a="date:${k}" aria-pressed="${S.date===k}" aria-label="${fmt(k)}">${d}<small>${l}</small></button>`}
+return `<div class="mh"><button data-a="mo:-1" ${mo<=3?'disabled':''} aria-label="‹">‹</button><b>${t.mo[mo]} ${y}</b><button data-a="mo:1" ${mo>=5?'disabled':''} aria-label="›">›</button></div><div class="cal">${c}</div><p class="note" style="margin:6px 0 0">${t.legend}</p>`}
+function widget(){const t=T(),p=PK[S.pkg],mx=S.date?left(S.date):CAP;
+return `<div class="card book"><h3>${t.wH}</h3><span class="lab">${t.wDate}</span>${cal()}${S.wErr?`<p class="err">${t.needDate}</p>`:''}
+<span class="lab">${t.wG}</span><div class="step"><button data-a="g:-1" ${S.guests<=1?'disabled':''} aria-label="-">−</button><b>${S.guests}</b><button data-a="g:1" ${S.guests>=mx?'disabled':''} aria-label="+">+</button></div>
+<span class="lab">${t.wP}</span>${t.pk.map((k,i)=>`<button class="opt" data-a="pk:${i}" aria-pressed="${i===S.pkg}"><span><b>${k.n}</b>${k.tag?`<span class="tag">${k.tag}</span>`:''}<small>${k.b}</small></span><b>${m(PK[i].p)}</b></button>`).join('')}
+<div class="tot">${t.total}: <b>${m(S.guests*p.p)}</b><br><small>${S.guests} × ${m(p.p)} · ${m(S.guests*p.h)} ${t.host}</small></div><button class="btn" data-a="cont:">${t.cont}</button><p class="note" style="margin-bottom:0">${t.excl}</p></div>`}
+function vTour(){const t=T();let c='';
+if(S.tab===0)c=`<div class="g2">${t.ov.map(o=>`<div class="card"><h3 style="font-size:17px">${o[0]}</h3><p style="margin:0">${o[1]}</p></div>`).join('')}</div>`;
+if(S.tab===1)c=`<div class="tl">${t.it.map(o=>`<div><time>${o[0]}</time> · <b>${o[1]}</b><small>${o[2]}</small></div>`).join('')}</div><p class="note">${t.notes[6]}</p>`;
+if(S.tab===2)c=`<div class="g2">${t.pk.map((k,i)=>`<div class="card"><h3>${k.n}${k.tag?`<span class="tag">${k.tag}</span>`:''}</h3><b style="color:var(--ink);font-size:20px">${m(PK[i].p)}</b><span class="note">${t.per}</span><ul class="ck" style="margin:10px 0">${k.i.map(x=>`<li>${x}</li>`).join('')}</ul><p class="note" style="margin:0">${k.b}<br>${t.hostL}: ${m(PK[i].h)}${t.per}</p></div>`).join('')}</div><p class="note">${t.notes[5]}</p>`;
+if(S.tab===3)c=`<div class="card"><ul class="ck">${t.notes.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+return `<div class="art">${art}</div><div class="wrap"><div class="cols"><div class="head"><p class="eb">${t.eb}</p><h1 style="font-size:clamp(28px,5vw,42px)">Tam Chúc Heritage Tour</h1><p style="margin:0;max-width:640px">${t.sub}</p><div class="facts">${t.facts.map(f=>`<div>${f[0]} <b>${f[1]}</b><small>${f[2]}</small></div>`).join('')}</div></div>${widget()}<div class="tabsec"><div class="tabs" role="tablist">${t.tabs.map((x,i)=>`<button role="tab" data-a="tab:${i}" aria-selected="${i===S.tab}">${x}</button>`).join('')}</div>${c}</div></div></div>`}
+function steps(n){return `<ol class="sts">${T().steps.map((x,i)=>`<li class="${i+1===n?'on':i+1<n?'dn':''}">${i+1<n?'✓ ':(i+1)+'. '}${x}</li>`).join('')}</ol>`}
+function summary(){const t=T(),p=PK[S.pkg];return `<div class="card" style="position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)"><h3>${t.sumH}</h3><div class="row"><span>Tour</span><b>Tam Chúc Heritage Tour</b></div><div class="row"><span>${t.lDate}</span><b>${fmt(S.date)}</b></div><div class="row"><span>${t.lGuests}</span><b>${S.guests}</b></div><div class="row"><span>${t.lPkg}</span><b>${t.pk[S.pkg].n}</b></div><div class="tot">${t.total}: <b>${m(S.guests*p.p)}</b><br><small>${m(S.guests*p.h)} ${t.host}</small></div><p class="note" style="margin:0">${t.excl}<br>${t.pay}</p></div>`}
+function fld(k,label,type,err){const f=S.f;return `<label class="f">${label}<input type="${type}" data-f="${k}" value="${esc(f[k])}" class="${err?'bad':''}" autocomplete="off">${err?`<span class="err">${err}</span>`:''}</label>`}
+function vCheckout(){const t=T(),f=S.f,e=S.e;let body;
+if(S.step===2)body=`<div class="card"><h2>${t.steps[1]}</h2>${fld('name',t.cName,'text',e.name)}${fld('phone',t.cPhone,'tel',e.phone)}${fld('email',t.cEmail,'email',e.email)}<span class="lab" style="margin-top:0">${t.cLang}</span><div class="seg" style="margin-bottom:14px">${t.langs.map((x,i)=>`<button data-a="lng:${i}" aria-pressed="${f.lang===i}">${x}</button>`).join('')}</div><label class="f">${t.cDiet}<textarea data-f="diet">${esc(f.diet)}</textarea></label><label class="f">${t.cNote}<textarea data-f="note">${esc(f.note)}</textarea></label><div class="acts"><button class="btn s" data-a="view:tour">${t.back}</button><button class="btn" style="width:auto;flex:1" data-a="to3:">${t.next}</button></div></div>`;
+else body=`<div class="card"><h2>${t.steps[2]}</h2><div class="row"><span>${t.lName}</span><b>${esc(f.name)}</b></div><div class="row"><span>${t.lContact}</span><b>${esc(f.phone)}${f.email?'<br>'+esc(f.email):''}</b></div><div class="row"><span>${t.lLang}</span><b>${t.langs[f.lang]}</b></div><div class="row"><span>${t.lDiet}</span><b>${f.diet?esc(f.diet):t.none}</b></div>${f.note?`<div class="row"><span>${t.cNote}</span><b>${esc(f.note)}</b></div>`:''}<ul class="ck" style="margin:14px 0 8px">${t.notes.slice(0,3).map(x=>`<li>${x}</li>`).join('')}</ul><label class="ag"><input type="checkbox" data-f="agree" ${f.agree?'checked':''}><span>${t.agree}</span></label>${e.agree?`<p class="err">${e.agree}</p>`:''}<div class="acts"><button class="btn s" data-a="step:2">${t.edit}</button><button class="btn" style="width:auto;flex:1" data-a="submit:">${t.submit}</button></div></div>`;
+return `<div class="wrap">${steps(S.step)}<div class="cols" style="grid-template-areas:none;grid-template-columns:${innerWidth>=900?'1fr 380px':'1fr'}"><div>${body}</div>${summary()}</div></div>`}
+function vDone(){const t=T(),b=S.last,p=PK[b.pkg];return `<div class="wrap" style="max-width:720px">${steps(4)}<div class="card"><h2>✅ ${t.dOk}</h2><span class="lab" style="margin-top:4px">${t.dCode}</span><div class="code">${b.code}</div><div class="acts" style="margin:0 0 14px"><button class="btn s" data-a="copy:">${S.copied?t.dCopied:t.dCopy}</button></div>
+<div class="row"><span>${t.lDate}</span><b>${fmt(b.date)}</b></div><div class="row"><span>${t.lGuests}</span><b>${b.guests}</b></div><div class="row"><span>${t.lPkg}</span><b>${t.pk[b.pkg].n}</b></div><div class="row"><span>${t.total}</span><b>${m(b.guests*p.p)}</b></div>
+<h3 style="margin-top:18px">${t.dNextH}</h3><ul class="ck">${t.dSteps.map(x=>`<li>${x}</li>`).join('')}</ul><p class="note">${t.dNote}</p><div class="acts"><button class="btn" style="width:auto" data-a="view:mine">${t.dMine}</button><button class="btn s" data-a="view:tour">${t.dHome}</button></div></div></div>`}
+function vMine(){const t=T(),q=S.qa.trim().toUpperCase(),L=B.filter(b=>!q||b.code.includes(q));
+return `<div class="wrap" style="max-width:760px"><h2>${t.mH}</h2><div class="srch"><input type="text" data-f="q" value="${esc(S.q)}" placeholder="${t.mQ}" aria-label="${t.mQ}"><button class="btn p" data-a="search:">${t.mGo}</button></div>${L.length?L.map(b=>{const p=PK[b.pkg],c=b.status==='cancel';return `<div class="card bk"><div class="top"><b style="font-family:ui-monospace,Consolas,monospace;color:var(--ink)">${b.code}</b><span class="st ${c?'c':''}">${t.st[b.status]}</span></div><div class="row"><span>${t.lDate}</span><b>${fmt(b.date)}</b></div><div class="row"><span>${t.lGuests} · ${t.lPkg}</span><b>${b.guests} · ${t.pk[b.pkg].n}</b></div><div class="row"><span>${t.total}</span><b>${m(b.guests*p.p)}</b></div><div class="row"><span>${t.lName}</span><b>${esc(b.name)}</b></div>${c?'':S.cx===b.code?`<div class="acts"><b style="align-self:center;color:var(--ink)">${t.sure}</b><button class="btn s" data-a="cxok:${b.code}">${t.yes}</button><button class="btn s" data-a="cx:">${t.no}</button></div>`:`<div class="acts"><button class="btn s" data-a="cx:${b.code}">${t.cancel}</button></div>`}</div>`}).join(''):`<div class="card">${t.mNone}</div>`}<p class="note">${t.mNote}</p></div>`}
+function draw(){const t=T();$('#lg').innerHTML=['vi','en'].map(l=>`<button data-a="lang:${l}" aria-pressed="${S.lang===l}">${l.toUpperCase()}</button>`).join('');document.documentElement.lang=S.lang;
+$('#nav').innerHTML=`<button data-a="view:tour" ${S.view==='tour'?'aria-current="page"':''}>${t.n1}</button><button data-a="view:mine" ${S.view==='mine'?'aria-current="page"':''}>${t.n2}${B.length?` (${B.length})`:''}</button>`;
+$('#ft').textContent=t.ft;$('#app').innerHTML={tour:vTour,checkout:vCheckout,done:vDone,mine:vMine}[S.view]()}
+function goTop(){window.scrollTo(0,0)}
+function act(a){const i=a.indexOf(':'),k=a.slice(0,i),v=a.slice(i+1),t=T();
+if(k==='view'){S.view=v;S.copied=false;S.cx='';if(v==='tour')S.wErr=false;goTop()}
+else if(k==='lang')S.lang=v;else if(k==='tab')S.tab=+v;
+else if(k==='mo'){S.cm.mo+=+v}
+else if(k==='date'){S.date=v;S.wErr=false;S.guests=Math.min(S.guests,left(v))}
+else if(k==='g')S.guests=Math.max(1,Math.min(S.date?left(S.date):CAP,S.guests+ +v));
+else if(k==='pk')S.pkg=+v;
+else if(k==='cont'){if(!S.date){S.wErr=true}else{S.view='checkout';S.step=2;S.e={};goTop()}}
+else if(k==='lng')S.f.lang=+v;
+else if(k==='step'){S.step=+v;goTop()}
+else if(k==='to3'){const f=S.f,e={};if(!f.name.trim())e.name=t.eName;if(!/^[0-9+\s().-]{8,16}$/.test(f.phone.trim()))e.phone=t.ePhone;if(f.email.trim()&&!/^\S+@\S+\.\S+$/.test(f.email.trim()))e.email=t.eEmail;S.e=e;if(!Object.keys(e).length){S.step=3;goTop()}}
+else if(k==='submit'){if(!S.f.agree){S.e={agree:t.eAgree}}else{const f=S.f,b={code:'TC-'+Math.random().toString(36).slice(2,7).toUpperCase(),date:S.date,guests:S.guests,pkg:S.pkg,name:f.name.trim(),phone:f.phone.trim(),email:f.email.trim(),lang:f.lang,diet:f.diet.trim(),note:f.note.trim(),status:'pending'};B.unshift(b);save();S.last=b;S.view='done';S.date='';S.f.agree=false;S.e={};goTop()}}
+else if(k==='copy'){try{navigator.clipboard.writeText(S.last.code)}catch(e){}S.copied=true}
+else if(k==='search')S.qa=S.q;
+else if(k==='cx')S.cx=v;
+else if(k==='cxok'){const b=B.find(x=>x.code===v);if(b)b.status='cancel';save();S.cx=''}
+draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)act(b.dataset.a)});
+document.addEventListener('input',e=>{const k=e.target.dataset.f;if(!k||e.target.type==='checkbox')return;if(k==='q')S.q=e.target.value;else S.f[k]=e.target.value});
+document.addEventListener('change',e=>{if(e.target.dataset.f==='agree')S.f.agree=e.target.checked});
+addEventListener('resize',()=>{if(S.view==='checkout')draw()});
+draw();
+</script></body></html>
